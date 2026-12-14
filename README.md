@@ -1,7 +1,6 @@
 <div align="center">
 
-<img width="1440" height="181" alt="jl9ybr" src="https://github.com/user-attachments/assets/07938ca1-d760-425a-bde1-b899a02a7c8d" />
+<img width="640" height="24" alt="iw6zdc" src="https://github.com/user-attachments/assets/8f64717a-9f8e-4e8d-b365-ba182b7159e2" />
+ㅤ
 
----  
 ![](https://komarev.com/ghpvc/?username=pinklampshade&color=F531AD&label=(˶ˆ꒳ˆ˵))
-
