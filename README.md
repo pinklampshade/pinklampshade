@@ -1,4 +1,7 @@
-<img width="736" height="550" alt="73c4a9ff2d7de99bbc44fb1dd67eedc8" src="https://github.com/user-attachments/assets/1e6dad7f-cf6a-4d2e-b3c5-d8c9dbeff3fd" />
+<div align="center">
 
+> <img width="1440" height="181" alt="jl9ybr" src="https://github.com/user-attachments/assets/07938ca1-d760-425a-bde1-b899a02a7c8d" />
 
-hi keeping ts empty till i figure out what to add
+---  
+![](https://komarev.com/ghpvc/?username=pinklampshade&color=F531AD&label=(˶ˆ꒳ˆ˵))
+
